@@ -1,0 +1,210 @@
+[
+  {
+    "id": "faq-kle-adm-1",
+    "category": "Admissions",
+    "question": "Who is eligible for BCA admission?",
+    "answer": "Candidates need a pass in PUC, 10+2 or an equivalent examination from a recognised board, with relevant subjects as prescribed by Rani Channamma University. Please confirm the current details with the college office.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-adm-2",
+    "category": "Admissions",
+    "question": "How do I apply for admission?",
+    "answer": "Get the form from the college office or enquire through the website, fill it in, attach a photograph and document copies, complete verification, pay the fee and keep the receipt.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-adm-3",
+    "category": "Admissions",
+    "question": "Which documents are needed for admission?",
+    "answer": "10th marks card, 12th or equivalent marks card, transfer certificate, conduct certificate, passport-size photographs and address proof. Caste or income and eligibility certificates are needed only where applicable.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-adm-4",
+    "category": "Admissions",
+    "question": "Do I need to carry original documents?",
+    "answer": "Yes, carry originals for verification and keep photocopies.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-adm-5",
+    "category": "Admissions",
+    "question": "Can diploma holders apply?",
+    "answer": "Students with a diploma or equivalent should contact the college to confirm eligibility.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-adm-6",
+    "category": "Admissions",
+    "question": "When is my admission confirmed?",
+    "answer": "Admission is provisional until all documents are verified and fees are paid.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-adm-7",
+    "category": "Admissions",
+    "question": "What is the last date to apply?",
+    "answer": "The handbook does not give a date. Please confirm the current details with the college office.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-fee-1",
+    "category": "Fees",
+    "question": "What is the BCA fee?",
+    "answer": "The handbook does not give an amount. Please confirm the current details with the college office.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-fee-2",
+    "category": "Fees",
+    "question": "How do I pay the fee?",
+    "answer": "Confirm the payment mode and last date at the college office, and keep the original receipt.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-fee-2",
+    "category": "Fees",
+    "question": "Are scholarships or fee concessions available?",
+    "answer": "SAMPLE: Placeholder note — students can enquire at the accounts desk about applicable government or institutional scholarships once official guidelines are uploaded.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-dep-1",
+    "category": "Departments",
+    "question": "Which programme does the college offer?",
+    "answer": "The handbook lists the Bachelor of Computer Applications (BCA).",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-dep-2",
+    "category": "Departments",
+    "question": "What core areas does the BCA program focus on?",
+    "answer": "SAMPLE: Placeholder overview — programming fundamentals, data structures, database management, web development, operating systems, and a final project across six semesters.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-aca-1",
+    "category": "Academics",
+    "question": "How long is the BCA course?",
+    "answer": "Three years, divided into six semesters.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-aca-2",
+    "category": "Academics",
+    "question": "Which university is the college affiliated with?",
+    "answer": "Rani Channamma University, Belagavi.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-aca-3",
+    "category": "Academics",
+    "question": "What is the medium of instruction?",
+    "answer": "English.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-aca-4",
+    "category": "Academics",
+    "question": "How many seats are there?",
+    "answer": "The sample handbook lists an intake of 180 seats. Please confirm the current details with the college office.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-aca-5",
+    "category": "Academics",
+    "question": "Are students expected to follow a code of conduct?",
+    "answer": "Yes, students must follow the college code of conduct and academic regulations.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-aca-1",
+    "category": "Academics",
+    "question": "How is internal assessment structured?",
+    "answer": "SAMPLE: Placeholder policy combines internal tests, lab records, assignments, and attendance. Verify official weightage in the approved university syllabus.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-aca-2",
+    "category": "Academics",
+    "question": "Where can students view semester exam timetables?",
+    "answer": "SAMPLE: Exam timetables are posted on the campus notice board and shared by faculty coordinators when finalized.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-fac-1",
+    "category": "Facilities",
+    "question": "What facilities does the college have?",
+    "answer": "A computer laboratory, classrooms, learning resources, a library, student and administrative support, and sports and co-curricular activities.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-fac-2",
+    "category": "Facilities",
+    "question": "Is there a library?",
+    "answer": "Yes, with reference materials. The handbook does not give timings.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-fac-2",
+    "category": "Facilities",
+    "question": "Can students use the lab for project practice?",
+    "answer": "SAMPLE: Placeholder rule — free slots may be used with permission from the lab in-charge during working hours, with sample capacity for one batch per scheduled session.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-evt-1",
+    "category": "Events",
+    "question": "What types of events appear in the campus calendar?",
+    "answer": "SAMPLE: Placeholder entries include freshers' orientation, coding workshops, guest talks, and an annual college tech event.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-evt-2",
+    "category": "Events",
+    "question": "How do students register for upcoming workshops?",
+    "answer": "SAMPLE: Registration details are announced with each official circular. Live event lookup is not included in this version.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-con-1",
+    "category": "Contact",
+    "question": "Where is the college?",
+    "answer": "Near Byali Kata Circle, Gokak 591307, Belagavi District, Karnataka.",
+    "source": "FAQ",
+    "isSample": true
+  },
+  {
+    "id": "faq-kle-con-2",
+    "category": "Contact",
+    "question": "How can I contact the college?",
+    "answer": "Phone 08332-228650, mobile 9980536788 or 7204349740, email klebcagokak@gmail.com, website klebcagokak.com.",
+    "source": "FAQ",
+    "isSample": true
+  }
+]
